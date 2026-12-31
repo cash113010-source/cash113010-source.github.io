@@ -1,0 +1,4 @@
+Quiet Hands uses these open source projects:
+- three.js (MIT License)
+- PeerJS (MIT License)
+- vosk-browser and the Vosk small English model (vosk-model-small-en-us-0.15), by Alpha Cephei and Ciaran O'Reilly, Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
